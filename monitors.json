@@ -1,0 +1,810 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "displays": [
+    {
+      "brand": "Apple",
+      "model": "Studio Display (2022)",
+      "vendors": [
+        "APP"
+      ],
+      "products": [
+        44602,
+        44603,
+        44606,
+        44607
+      ],
+      "upstream": [
+        "tb3"
+      ],
+      "downstream": [
+        "c",
+        "c",
+        "c"
+      ],
+      "source": "https://support.apple.com/en-us/126265"
+    },
+    {
+      "brand": "Apple",
+      "model": "Studio Display (2026)",
+      "vendors": [
+        "APP"
+      ],
+      "products": [
+        44614,
+        44615
+      ],
+      "upstream": [
+        "tb5"
+      ],
+      "downstream": [
+        "c",
+        "c",
+        "tb5"
+      ],
+      "source": "https://support.apple.com/en-us/126324"
+    },
+    {
+      "brand": "Apple",
+      "model": "Studio Display XDR",
+      "vendors": [
+        "APP"
+      ],
+      "products": [
+        44610,
+        44611
+      ],
+      "upstream": [
+        "tb5"
+      ],
+      "downstream": [
+        "c",
+        "c",
+        "tb5"
+      ],
+      "source": "https://support.apple.com/en-us/126323"
+    },
+    {
+      "brand": "Apple",
+      "model": "Pro Display XDR",
+      "vendors": [
+        "APP"
+      ],
+      "products": [
+        44577,
+        44578,
+        44579,
+        44589,
+        44590,
+        44591
+      ],
+      "upstream": [
+        "tb3"
+      ],
+      "downstream": [
+        "c",
+        "c",
+        "c"
+      ],
+      "source": "https://support.apple.com/en-us/126265"
+    },
+    {
+      "brand": "Apple",
+      "model": "Thunderbolt Display",
+      "vendors": [
+        "APP"
+      ],
+      "products": [
+        37415
+      ],
+      "upstream": [
+        "cable"
+      ],
+      "downstream": [
+        "a",
+        "a",
+        "a",
+        "ethernet",
+        "firewire",
+        "tb"
+      ],
+      "source": "https://support.apple.com/en-us/112597"
+    },
+    {
+      "brand": "ASUS",
+      "model": "VG34VQ3B",
+      "vendors": [
+        "ACI",
+        "AUS"
+      ],
+      "upstream": [
+        "b"
+      ],
+      "downstream": [
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "other": [
+        "hdmi",
+        "hdmi",
+        "dp",
+        "dp",
+        "audio"
+      ],
+      "source": "https://www.asus.com/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg34vq3b/techspec/"
+    },
+    {
+      "brand": "ASUS",
+      "model": "PA279CV",
+      "vendors": [
+        "ACI",
+        "AUS"
+      ],
+      "aliases": [
+        "ProArt PA279CV"
+      ],
+      "upstream": [
+        "c"
+      ],
+      "downstream": [
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "source": "https://www.asus.com/us/displays-desktops/monitors/proart/proart-display-pa279cv/techspec/"
+    },
+    {
+      "brand": "Lenovo",
+      "model": "P24q-10",
+      "vendors": [
+        "LEN"
+      ],
+      "aliases": [
+        "ThinkVision P24q-10"
+      ],
+      "upstream": [
+        "b"
+      ],
+      "downstream": [
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "other": [
+        "hdmi",
+        "hdmi",
+        "dp",
+        "miniDP",
+        "dpOut",
+        "audio"
+      ],
+      "source": "https://psref.lenovo.com/syspool/Sys/PDF/datasheet/ThinkVision_P24q_datasheet_EN.pdf#page=1"
+    },
+    {
+      "brand": "Acer",
+      "model": "XB273U NX",
+      "vendors": [
+        "ACR"
+      ],
+      "aliases": [
+        "Predator XB273U NX"
+      ],
+      "upstream": [
+        "b"
+      ],
+      "downstream": [
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "source": "https://www.acer.com/gb-en/predator/monitors/xb3/pdp/UM.HX3EE.X23"
+    },
+    {
+      "brand": "Alienware",
+      "model": "AW3423DWF",
+      "vendors": [
+        "DEL",
+        "AWE"
+      ],
+      "aliases": [
+        "DELL AW3423DWF"
+      ],
+      "upstream": [
+        "b"
+      ],
+      "downstream": [
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "source": "https://www.dell.com/en-us/shop/alienware-34-curved-qd-oled-gaming-monitor-aw3423dwf/apd/210-BFRP"
+    },
+    {
+      "brand": "AOC",
+      "model": "Q27G2U",
+      "vendors": [
+        "AOC"
+      ],
+      "aliases": [
+        "Q27G2U/BK"
+      ],
+      "upstream": [
+        "b"
+      ],
+      "downstream": [
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "source": "https://aoc.com/uk/products/17/leaflet?language=en-US#page=4"
+    },
+    {
+      "brand": "BenQ",
+      "model": "PD2705U",
+      "vendors": [
+        "BNQ"
+      ],
+      "upstream": [
+        "c",
+        "b",
+        "b"
+      ],
+      "downstream": [
+        "a",
+        "a",
+        "a",
+        "c"
+      ],
+      "source": "https://www.benq.com/en-us/monitor/creative-pro/pd2705u/spec.html"
+    },
+    {
+      "brand": "BenQ",
+      "model": "PD3220U",
+      "vendors": [
+        "BNQ"
+      ],
+      "upstream": [
+        "tb3",
+        "b"
+      ],
+      "downstream": [
+        "a",
+        "a",
+        "a",
+        "c",
+        "tb3"
+      ],
+      "other": [
+        "hdmi",
+        "hdmi",
+        "dp"
+      ],
+      "source": "https://www.benq.com/en-us/monitor/creative-pro/pd3220u/spec.html"
+    },
+    {
+      "brand": "Cooler Master",
+      "model": "GP27U",
+      "vendors": [
+        "CMN",
+        "CMI"
+      ],
+      "aliases": [
+        "Tempest GP27U"
+      ],
+      "upstream": [],
+      "downstream": [
+        "a",
+        "a"
+      ],
+      "source": "https://sfcc.coolermaster.com/en-us/products/tempest-gp27u.html"
+    },
+    {
+      "brand": "Dell",
+      "model": "U2723QE",
+      "vendors": [
+        "DEL"
+      ],
+      "upstream": [
+        "c",
+        "c"
+      ],
+      "downstream": [
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "c"
+      ],
+      "source": "https://www.dell.com/en-us/shop/cty/apd/210-bdpf"
+    },
+    {
+      "brand": "Dell",
+      "model": "U3223QE",
+      "vendors": [
+        "DEL"
+      ],
+      "upstream": [
+        "c",
+        "c"
+      ],
+      "downstream": [
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "c"
+      ],
+      "source": "https://www.dell.com/en-us/shop/dell-ultrasharp-32-4k-usb-c-hub-monitor-u3223qe/apd/210-bdph/monitors-monitor-accessories"
+    },
+    {
+      "brand": "Dell",
+      "model": "U2724DE",
+      "vendors": [
+        "DEL"
+      ],
+      "upstream": [
+        "tb4",
+        "c"
+      ],
+      "downstream": [
+        "a",
+        "a",
+        "a",
+        "a",
+        "c",
+        "tb4"
+      ],
+      "source": "https://www.dell.com/en-us/shop/dell-ultrasharp-27-thunderbolt-hub-monitor-u2724de/apd/210-bksj"
+    },
+    {
+      "brand": "Dell",
+      "model": "U2725QE",
+      "vendors": [
+        "DEL"
+      ],
+      "upstream": [
+        "tb4",
+        "c"
+      ],
+      "downstream": [
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "c",
+        "c",
+        "tb4"
+      ],
+      "source": "https://www.dell.com/en-us/shop/monitors/apd/dell-ultrasharp-27-4k-thunderbolt-hub-monitor-u2725qe/U2725QE_Monitor/-"
+    },
+    {
+      "brand": "Dell",
+      "model": "P2723DE",
+      "vendors": [
+        "DEL"
+      ],
+      "upstream": [
+        "c"
+      ],
+      "downstream": [
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "source": "https://www.dell.com/en-us/shop/dell-27-usb-c-hub-monitor-p2723de/apd/210-bdlj/monitors-monitor-accessories"
+    },
+    {
+      "brand": "Dell",
+      "model": "P2723D",
+      "vendors": [
+        "DEL"
+      ],
+      "upstream": [
+        "b"
+      ],
+      "downstream": [
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "source": "https://www.dell.com/en-us/shop/dell-27-monitor-p2723d/apd/210-bdkg/monitors-monitor-accessories"
+    },
+    {
+      "brand": "EIZO",
+      "model": "EV2785",
+      "vendors": [
+        "EIZ",
+        "ENC"
+      ],
+      "aliases": [
+        "FlexScan EV2785"
+      ],
+      "upstream": [
+        "c"
+      ],
+      "downstream": [
+        "a",
+        "a"
+      ],
+      "other": [
+        "hdmi",
+        "hdmi",
+        "dp"
+      ],
+      "source": "https://www.eizoglobal.com/products/flexscan/ev2785/index.html"
+    },
+    {
+      "brand": "EIZO",
+      "model": "EV2795",
+      "vendors": [
+        "EIZ",
+        "ENC"
+      ],
+      "aliases": [
+        "FlexScan EV2795"
+      ],
+      "upstream": [
+        "c",
+        "b"
+      ],
+      "downstream": [
+        "a",
+        "a",
+        "a",
+        "c"
+      ],
+      "source": "https://www.eizoglobal.com/products/flexscan/ev2795/index.html"
+    },
+    {
+      "brand": "Gigabyte",
+      "model": "M32U",
+      "vendors": [
+        "GBT"
+      ],
+      "upstream": [
+        "b",
+        "c"
+      ],
+      "downstream": [
+        "a",
+        "a",
+        "a"
+      ],
+      "source": "https://download.gigabyte.com/FileList/Manual/GIGABYTE_M32U_UM_ENGLISH.pdf#page=10"
+    },
+    {
+      "brand": "HP",
+      "model": "E24 G5",
+      "vendors": [
+        "HPN",
+        "HWP"
+      ],
+      "aliases": [
+        "E24 G5 FHD"
+      ],
+      "upstream": [
+        "b"
+      ],
+      "downstream": [
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "source": "https://h20195.www2.hp.com/v2/GetDocument.aspx?docname=c08392793#page=5"
+    },
+    {
+      "brand": "HP",
+      "model": "E27 G5",
+      "vendors": [
+        "HPN",
+        "HWP"
+      ],
+      "aliases": [
+        "E27 G5 FHD"
+      ],
+      "upstream": [
+        "b"
+      ],
+      "downstream": [
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "other": [
+        "hdmi",
+        "dp"
+      ],
+      "source": "https://h20195.www2.hp.com/v2/getpdf.aspx/c08459084.pdf#page=3"
+    },
+    {
+      "brand": "Huawei",
+      "model": "MateView",
+      "vendors": [
+        "HUA"
+      ],
+      "aliases": [
+        "HSN-CBA",
+        "HSN-CAA"
+      ],
+      "upstream": [
+        "c"
+      ],
+      "downstream": [
+        "a",
+        "a"
+      ],
+      "source": "https://consumer.huawei.com/latin/monitors/mateview/specs//"
+    },
+    {
+      "brand": "LG",
+      "model": "27MD5KL-B",
+      "vendors": [
+        "GSM"
+      ],
+      "aliases": [
+        "27MD5KL"
+      ],
+      "upstream": [
+        "tb3"
+      ],
+      "downstream": [
+        "c",
+        "c",
+        "c"
+      ],
+      "source": "https://www.lg.com/us/monitors/lg-27md5kl-b-5k-uhd-led-monitor"
+    },
+    {
+      "brand": "LG",
+      "model": "27UP850-W",
+      "vendors": [
+        "GSM"
+      ],
+      "aliases": [
+        "27UP850"
+      ],
+      "upstream": [
+        "c"
+      ],
+      "downstream": [
+        "a",
+        "a"
+      ],
+      "source": "https://www.lg.com/uk/monitors/uhd-4k-5k/27up850-w/"
+    },
+    {
+      "brand": "LG",
+      "model": "32UN880-B",
+      "vendors": [
+        "GSM"
+      ],
+      "aliases": [
+        "32UN880"
+      ],
+      "upstream": [
+        "c"
+      ],
+      "downstream": [
+        "a",
+        "a"
+      ],
+      "source": "https://www.lg.com/us/monitors/lg-32un880-b-4k-uhd-led-monitor"
+    },
+    {
+      "brand": "MSI",
+      "model": "MAG 274QRF QD E2",
+      "vendors": [
+        "MSI"
+      ],
+      "upstream": [
+        "b"
+      ],
+      "downstream": [
+        "a",
+        "a"
+      ],
+      "source": "https://www.msi.com/Monitor/MAG-274QRF-QD-E2/Specification"
+    },
+    {
+      "brand": "MSI",
+      "model": "MPG 321URX QD-OLED",
+      "vendors": [
+        "MSI"
+      ],
+      "aliases": [
+        "MPG 321URX"
+      ],
+      "upstream": [
+        "b"
+      ],
+      "downstream": [
+        "a",
+        "a"
+      ],
+      "source": "https://www.msi.com/Monitor/MPG-321URX-QD-OLED/Specification"
+    },
+    {
+      "brand": "Philips",
+      "model": "279P1",
+      "vendors": [
+        "PHL"
+      ],
+      "aliases": [
+        "279P1/00",
+        "279P1/01"
+      ],
+      "upstream": [
+        "c"
+      ],
+      "downstream": [
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "other": [
+        "hdmi",
+        "hdmi",
+        "dp",
+        "audio",
+        "ethernet"
+      ],
+      "source": "https://www.documents.philips.com/assets/20230609/b584887ac5d24fef827eb01c006876c0.pdf#page=23"
+    },
+    {
+      "brand": "Philips",
+      "model": "279P1LR",
+      "vendors": [
+        "PHL"
+      ],
+      "upstream": [
+        "c"
+      ],
+      "downstream": [
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "source": "https://www.documents.philips.com/assets/20230609/b584887ac5d24fef827eb01c006876c0.pdf#page=23"
+    },
+    {
+      "brand": "Razer",
+      "model": "Raptor 27",
+      "vendors": [
+        "RZR"
+      ],
+      "upstream": [
+        "c"
+      ],
+      "downstream": [
+        "a",
+        "a"
+      ],
+      "other": [
+        "hdmi",
+        "dp"
+      ],
+      "source": "https://www.razer.com/newsroom/press-releases/razer-introduces-the-razer-raptor-its-first-27-inch-gaming-monitor"
+    },
+    {
+      "brand": "Samsung",
+      "model": "S32D804U",
+      "vendors": [
+        "SAM"
+      ],
+      "aliases": [
+        "S32D804UA",
+        "LS32D804UANXGO",
+        "S32D80UD"
+      ],
+      "upstream": [
+        "c",
+        "b"
+      ],
+      "downstream": [
+        "a",
+        "a",
+        "a"
+      ],
+      "source": "https://www.samsung.com/us/monitors/high-resolution/32-inch-viewfinity-s8-s80ud-4k-uhd-hdr10-high-resolution-monitor-with-usb-c-and-ergonomic-stand-sku-ls32d804uanxgo/"
+    },
+    {
+      "brand": "Samsung",
+      "model": "S27D804U",
+      "vendors": [
+        "SAM"
+      ],
+      "aliases": [
+        "S27D804UA",
+        "LS27D804UAEXXY",
+        "S27D80UD"
+      ],
+      "upstream": [
+        "c",
+        "b"
+      ],
+      "downstream": [
+        "a",
+        "a",
+        "a"
+      ],
+      "source": "https://www.samsung.com/au/monitors/high-resolution/viewfinity-s8-27-inch-uhd-usbc-easysetupstand-ls27d804uaexxy/"
+    },
+    {
+      "brand": "Sony",
+      "model": "SDM-U27M90",
+      "vendors": [
+        "SNY"
+      ],
+      "aliases": [
+        "INZONE M9"
+      ],
+      "upstream": [
+        "c",
+        "b"
+      ],
+      "downstream": [
+        "a",
+        "a",
+        "a"
+      ],
+      "other": [
+        "hdmi",
+        "hdmi",
+        "dp",
+        "audio"
+      ],
+      "source": "https://www.sony.co.uk/electronics/support/televisions-projectors-monitors/sdm-u27m90/specifications"
+    },
+    {
+      "brand": "ViewSonic",
+      "model": "VP2768a",
+      "vendors": [
+        "VSC"
+      ],
+      "upstream": [
+        "c",
+        "b"
+      ],
+      "downstream": [
+        "a",
+        "a"
+      ],
+      "source": "https://www.viewsonic.com/global/products/lcd/VP2768a"
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "A27Ui",
+      "vendors": [
+        "XMI",
+        "MIQ"
+      ],
+      "aliases": [
+        "A27Ui 120Hz"
+      ],
+      "upstream": [
+        "c"
+      ],
+      "downstream": [
+        "a",
+        "a"
+      ],
+      "source": "https://www.mi.com/global/product/xiaomi-4k-monitor-a27ui-120hz/specs/"
+    }
+  ]
+}
